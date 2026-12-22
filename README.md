@@ -11,11 +11,12 @@ it automatically in a few seconds.
 
 ## What it does
 - Reads data from Excel (Candidate ID, Candidate Name, Date, Certificate ID)
-- Replaces the placeholders <<CANDIDATE NAME>>, <<DATE>> and
-  <<CERTIFICATE ID>> in the Word template
+- Placeholders in the Word file must be typed exactly as shown above.
 - Exports one PDF per candidate, named by Candidate ID (for example, 101.pdf)
 - Asks you to pick the Word template and the output folder using popups,
   so no coding is needed to run it
+
+
 
 ## Excel layout
 | A | B | C | D |
