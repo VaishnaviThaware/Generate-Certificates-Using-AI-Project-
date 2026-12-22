@@ -16,7 +16,7 @@ it automatically in a few seconds.
 - Asks you to pick the Word template and the output folder using popups,
   so no coding is needed to run it
 
-![Sample Certificate](certificate.png)
+![Sample Certificate](1.pdf)
 
 ## Excel layout
 | A | B | C | D |
